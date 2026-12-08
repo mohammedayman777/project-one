@@ -62,6 +62,7 @@ body {
   color: hsl(211.15deg 82.54% 24.71%);
   margin: 10px 5px;
   padding: 8px 5px;
+  border-bottom: 1px solid hsl(210deg 100% 94.12%);
 }
 .about .about-img {
   float: left;
@@ -111,13 +112,11 @@ body {
   padding: 20px;
 }
 
-.skill .skill-list {
-  list-style: none;
-  margin: 25px 0px;
-}
 
-.skill .skill-list li {
+
+.skill .card {
   display: inline-block;
+  vertical-align: top;
   width: 20%;
   height: 130px;
   background-color: hsl(206, 27%, 88%);
@@ -126,7 +125,7 @@ body {
   margin: 5px;
 }
 
-.skill .skill-list li h3 {
+.skill .card h3 {
   color: hsl(206.83deg 87.03% 36.27%);
 }
 
@@ -186,9 +185,12 @@ body {
   margin-left: 2px;
 }
 
-.contact h5,
+.contact h5{
+  color: white;
+}
 .contact h2{
   color: white;
+  border-bottom: 1px solid hsl(210.71deg 41.58% 39.61%);
 }
 
 .footer{
